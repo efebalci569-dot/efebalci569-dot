@@ -1,6 +1,6 @@
 <div align="center">
 
-# Efe Balcı
+# Hüseyin Efe
 
 **Web · Masaüstü · Oyun**
 
